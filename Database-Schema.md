@@ -1,5 +1,3 @@
-# **Database Schema**
-
 ## `users`
 
 | column name | data type | details                   |
@@ -59,4 +57,5 @@
 * `user_id` references `users` table
 * `car_id` references `cars` table
 
-![](https://dbdiagram.io/d/RhythmRealm-65f0f434b1f3d4062cc537b7)
+
+[Diagram Link](https://dbdiagram.io/d/RhythmRealm-65f0f434b1f3d4062cc537b7)
