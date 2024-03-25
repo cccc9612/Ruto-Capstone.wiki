@@ -1,5 +1,3 @@
-# Feature List
-
 Ruto, a clone of Turo, is a car rental platform where users can rent vehicles from car owners. 
 Owners can also add and update vehicles on the site.
 
