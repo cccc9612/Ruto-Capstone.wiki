@@ -1,6 +1,3 @@
 # Welcome to the Ruto-Capstone wiki!
 
-### MVP Feature List
-### User Stories
-### Database Schema
-### Wireframes
+[Database Schema](https://github.com/cccc9612/Ruto-Capstone/wiki/Database-Schema)
