@@ -58,4 +58,4 @@
 * `car_id` references `cars` table
 
 
-[Diagram Link](https://dbdiagram.io/d/RhythmRealm-65f0f434b1f3d4062cc537b7)
+![](https://github.com/cccc9612/Ruto-Capstone/blob/main/group_project_resources/example_project_planning_docs/database_schema.png)
