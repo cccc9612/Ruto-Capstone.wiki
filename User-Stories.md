@@ -50,7 +50,7 @@
 ### Adding Cars
 
 * As a logged-in user, I want to be able to add cars.
-  * When I'm on the `users/current/cars/new` page:
+  * When I'm on the `/users/current/cars/new` page:
     * I can add a new car.
 
 ### Updating Cars
