@@ -1,5 +1,3 @@
-# Ruto - User Stories
-
 ## Users
 
 ### Sign Up
@@ -79,7 +77,7 @@
 ### Adding Reviews
 
 * As a logged-in user, I want to be able to create a new review.
-  * When I'm on the `/users/cars/:id` page:
+  * When I'm on the `/cars/:id` page:
     * I can create a new review.
 
 
@@ -100,9 +98,9 @@
 
 ### Viewing Favorites
 
-* As a logged-in _or_ logged-out user, I want to be able to view all the likes of the cars.
-  * When I'm on the `/cars` age:
-    * I can view the total likes of the cars.
+* As a logged-in user, I want to be able to view all my favorites.
+  * When I'm on the  `/users/favorites` page:
+    * I can view all my favorite cars.
 
 
 ### Adding Favorites
