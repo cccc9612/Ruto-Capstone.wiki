@@ -57,5 +57,4 @@
 * `user_id` references `users` table
 * `car_id` references `cars` table
 
-
-![](https://github.com/cccc9612/Ruto-Capstone/blob/main/group_project_resources/example_project_planning_docs/database_schema.png)
+https://github.com/cccc9612/Ruto-Capstone/blob/main/assets/database_schema.png
