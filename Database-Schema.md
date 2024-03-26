@@ -1,3 +1,5 @@
+# **Database Schema**
+
 ## `users`
 
 | column name | data type | details                   |
@@ -17,6 +19,7 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
+| price       | integer   | not null              |
 | year        | integer   | not null              |
 | model       | string    | not null              |
 | make        | string    | not null              |
@@ -56,6 +59,5 @@
 
 * `user_id` references `users` table
 * `car_id` references `cars` table
-
 
 ![](https://github.com/cccc9612/Ruto-Capstone/blob/main/assets/database_schema.png)
